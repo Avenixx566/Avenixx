@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Avenix STUDIO</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+    line-height:1.7;
+}
+
+/* HEADER */
+
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:
+    linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.92)),
+    url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1600&auto=format&fit=crop') center/cover;
+}
+
+.hero{
+    max-width:850px;
+}
+
+.hero h1{
+    font-size:70px;
+    color:#00e5ff;
+    margin-bottom:15px;
+    text-shadow:0 0 20px #00e5ff;
+}
+
+.hero h2{
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+.hero p{
+    color:#ddd;
+    font-size:18px;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#00e5ff;
+    color:black;
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+/* SECTION */
+
+section{
+    padding:90px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:42px;
+    color:#00e5ff;
+    margin-bottom:50px;
+}
+
+/* ABOUT */
+
+.about{
+    text-align:center;
+    max-width:850px;
+    margin:auto;
+    color:#ccc;
+    font-size:18px;
+}
+
+/* SERVICES */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#111;
+    padding:30px;
+    border-radius:18px;
+    border:1px solid #222;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(0,229,255,0.3);
+}
+
+.card h3{
+    color:#00e5ff;
+    margin-bottom:20px;
+    font-size:25px;
+}
+
+.card ul{
+    list-style:none;
+}
+
+.card ul li{
+    margin-bottom:12px;
+    color:#ddd;
+}
+
+/* WHY */
+
+.why{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.why-box{
+    background:#111;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    border:1px solid #222;
+    transition:0.3s;
+}
+
+.why-box:hover{
+    box-shadow:0 0 15px rgba(0,229,255,0.2);
+}
+
+/* FOR */
+
+.for-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.for-box{
+    background:#111;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    border:1px solid #222;
+}
+
+/* TESTIMONIAL */
+
+.testimonial{
+    background:#111;
+    padding:30px;
+    border-left:4px solid #00e5ff;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.testimonial p{
+    color:#ddd;
+    margin-bottom:10px;
+}
+
+/* TAGLINE */
+
+.tagline{
+    text-align:center;
+    font-size:30px;
+    color:#00e5ff;
+    font-style:italic;
+}
+
+/* CTA */
+
+.cta{
+    text-align:center;
+    background:#0b0b0b;
+}
+
+.cta h2{
+    font-size:42px;
+    color:#00e5ff;
+    margin-bottom:20px;
+}
+
+.cta p{
+    color:#ccc;
+    margin-bottom:35px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#050505;
+    border-top:1px solid #222;
+    text-align:center;
+    padding:40px 20px;
+    color:#999;
+}
+
+footer a{
+    color:#00e5ff;
+    text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>Avenix STUDIO</h1>
+
+<h2>Jasa Editing Foto & Video Profesional</h2>
+
+<p>
+Tingkatkan kualitas kontenmu dengan hasil editing yang modern,
+aesthetic, dan profesional. Kami siap membantu membuat foto
+dan video tampil lebih menarik untuk kebutuhan personal maupun bisnis.
+</p>
+
+<a href="https://wa.me/6285849619553" class="btn">
+Order Sekarang
+</a>
+
+</div>
+
+</header>
+
+<!-- ABOUT -->
+
+<section>
+
+<h2 class="title">Tentang Kami</h2>
+
+<div class="about">
+
+<p>
+Avenix STUDIO adalah layanan editing foto dan video yang fokus
+pada kualitas visual, detail, dan kreativitas. Mulai dari konten
+sosial media hingga branding bisnis, kami hadir untuk memberikan
+hasil terbaik sesuai gaya yang kamu inginkan.
+</p>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section>
+
+<h2 class="title">Layanan Kami</h2>
+
+<div class="services">
+
+<div class="card">
+
+<h3>📸 Editing Foto</h3>
+
+<ul>
+<li>Retouch wajah</li>
+<li>Color grading</li>
+<li>Manipulasi foto</li>
+<li>Background removal</li>
+<li>Foto aesthetic</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>🎬 Editing Video</h3>
+
+<ul>
+<li>Video cinematic</li>
+<li>TikTok & Reels</li>
+<li>YouTube editing</li>
+<li>Velocity edit</li>
+<li>Motion & transition</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>🎨 Design & Branding</h3>
+
+<ul>
+<li>Logo bisnis</li>
+<li>Poster & banner</li>
+<li>Thumbnail YouTube</li>
+<li>Feed Instagram</li>
+<li>Branding social media</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WHY -->
+
+<section>
+
+<h2 class="title">Kenapa Memilih Kami?</h2>
+
+<div class="why">
+
+<div class="why-box">✔ Hasil HD & Profesional</div>
+<div class="why-box">✔ Fast Response</div>
+<div class="why-box">✔ Harga Terjangkau</div>
+<div class="why-box">✔ Bisa Request Style</div>
+<div class="why-box">✔ Revisi Sesuai Kebutuhan</div>
+<div class="why-box">✔ Pengerjaan Cepat & Rapi</div>
+
+</div>
+
+</section>
+
+<!-- COCOK -->
+
+<section>
+
+<h2 class="title">Cocok Untuk</h2>
+
+<div class="for-list">
+
+<div class="for-box">Content Creator</div>
+<div class="for-box">UMKM & Online Shop</div>
+<div class="for-box">YouTuber & Streamer</div>
+<div class="for-box">Brand Clothing</div>
+<div class="for-box">Personal Branding</div>
+<div class="for-box">Event & Promosi
